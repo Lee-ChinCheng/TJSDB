@@ -1,0 +1,12 @@
+pid,iid,team,injury_date,injured_list,reason
+2021090101,001,MIN,2021-08-23,10-day,Right forearm tightness
+2021090101,002,MIN,2022-03-20,60-day,Tommy John surgery
+2021090101,003,MIN,2023-04-29,15-dayt,Right triceps strain
+2021090801,001,DET,2021-07-19,10-day,Right arm soreness
+2021090801,002,DET,2021-08-18,60-day,Right arm soreness
+2012070901,001,ARI,2012-04-21,15-day,right shoulder impingement
+2012070901,002,ARI,2012-06-27,15-day,Sore right elbow
+2012070901,003,ARI,2013-02-18,60-day,Tommy John surgery
+2012070901,004,ARI,2014-03-30,60-day,Tommy John surgery
+2012070901,005,LAD,2018-08-07,10-day,Right forearm tightness
+2012070901,006,WSH,2021-06-12,10-day,Right elbow inflammation
