@@ -3,6 +3,10 @@ Tommy John Surgery Medical Database
 
 A project for RDBMS design, covering ER models and the relational schema for players, surgery cases, surgeons, injury records and rehabilitation.
 
+## Data Source
+
+Tommy John surgery data comes from the public [Tommy John Surgery List](https://docs.google.com/spreadsheets/d/1gQujXQQGOVNaiuwSN680Hq-FDVsCwvN-3AazykOBON0/edit#gid=0) (@MLBPlayerAnalys), maintained by Jon Roegele. The spreadsheet was found through the references of the Wikipedia article [List of baseball players who underwent Tommy John surgery](https://en.wikipedia.org/wiki/List_of_baseball_players_who_underwent_Tommy_John_surgery).
+
 ## ER Model
 
 ### Chen's notation
